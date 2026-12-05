@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.brian.pathwalker.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "event.input.KeyboardHandlerMixin",
+    "event.render.GuiMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

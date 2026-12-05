@@ -1,0 +1,6 @@
+[versions]
+id = "pathwalker"
+name = "Brian Client"
+version = "0.1.0"
+group = "com.brian"
+tweaker = "pathwalker.accesswidener"
