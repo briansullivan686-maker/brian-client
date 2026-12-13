@@ -1,0 +1,8 @@
+{
+	"key.category.pathwalker.controls": "Void",
+	"key.pathwalker.open": "Open Void",
+	"key.pathwalker.stop": "Stop Void",
+	"key.pathwalker.edit_delete": "Route editor: delete the node you look at",
+	"key.pathwalker.edit_add": "Route editor: add a node where you look",
+	"key.pathwalker.edit_undo": "Route editor: undo"
+}

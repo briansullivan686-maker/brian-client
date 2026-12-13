@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "pathwalker",
+	"version": "${version}",
+	"name": "Void",
+	"description": "Finds the fastest safe route and walks it with normal player movement, or flies it by Aspect of the Void.",
+	"authors": [
+		"Me!"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/pathwalker/icon.png",
+	"environment": "client",
+	"mixins": ["pathwalker.movement.mixins.json", "pathwalker.mixins.json", "voidgui.mixins.json"],
+	"entrypoints": {
+		"client": [
+			"com.pathwalker.PathWalkerClient",
+			"com.voidclient.gui.lab.GuiLabClient",
+			{
+				"value": "com.brian.pathwalker.PathWalker",
+				"adapter": "kotlin"
+			}
+		],
+		"modmenu": [
+			{
+				"value": "com.brian.pathwalker.config.modmenu.ModMenuCompatibility",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

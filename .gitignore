@@ -1,0 +1,66 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric
+
+run/
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Island maps are captures of Hypixel builds with no redistribution license
+benchmark-maps/*/world/
+benchmark-maps/*/original/
+benchmark-maps/collections/*/world/
+benchmark-maps/**/screenshots/
+
+# Shared PathWalker data, kept outside the repository and linked in with directory
+# junctions (see docs/dev-setup.md), so large map worlds, screenshots and benchmark results are never duplicated or
+# committed.
+benchmark-results/
+
+# logs and local tooling
+*.log
+.claude/settings.local.json
+
+# In-game screenshots of the island maps, kept with the shared data for the same licence reason
+docs/verification/render-overhaul/islands/
+
+# Never published: test maps, the hand trainer and its recordings, the trained hand model, logs
+benchmark-maps/
+benchmark-routes/
+handtrainer/
+logs/
+**/pathwalker-hand/
+model.json

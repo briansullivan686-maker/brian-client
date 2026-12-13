@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.pathwalker.movement.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SprintTimerAccessor", "MouseGrabAccessor", "FarmlandTrampleMixin", "MouseLockMixin", "KeyLockMixin"],
+  "injectors": {"defaultRequire": 1}
+}

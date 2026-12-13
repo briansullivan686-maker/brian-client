@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "package": "com.brian.pathwalker.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "event.input.KeyboardHandlerMixin",
+    "failsafe.ClientPacketListenerMixin",
+    "event.render.GuiMixin",
+    "qol.ContainerScreenAccessor",
+    "qol.LightmapMixin",
+    "qol.CameraMixin",
+    "qol.MouseHandlerMixin",
+    "qol.GameRendererMixin",
+    "qol.ScreenEffectRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
